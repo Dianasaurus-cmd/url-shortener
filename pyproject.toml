@@ -1,0 +1,13 @@
+[project]
+name = "urlshortener"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]",
+    "sqlmodel>=0.0.39",
+]
+
+[tool.fastapi]
+entrypoint = "main:app"
+
+# = from main import app
