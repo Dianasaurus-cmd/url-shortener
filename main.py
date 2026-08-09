@@ -68,7 +68,3 @@ def redirect(new_path):
     cursor.execute("SELECT url_long FROM sample WHERE url_short = ?", (new_path,))
     results = cursor.fetchall()[0][0]
     return RedirectResponse(results)
-
-
-
-#how yo update in sql
